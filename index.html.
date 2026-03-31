@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Maruti Car Launch 2026</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #0052cc;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .car-details {
+            margin-top: 20px;
+        }
+        .car-details h2 {
+            color: #0052cc;
+        }
+        .buy-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff6600;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .buy-link:hover {
+            background-color: #e65c00;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px 0;
+            background-color: #ddd;
+            border-top: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🚗 New Maruti Car Launch 2026</h1>
+    </header>
+
+    <div class="container">
+        <img src="https://via.placeholder.com/800x400.png?text=Maruti+New+Car" alt="New Maruti Car">
+        
+        <div class="car-details">
+            <h2>Car Highlights</h2>
+            <ul>
+                <li>Brand: Maruti Suzuki</li>
+                <li>Model: 2026 Edition</li>
+                <li>Engine: 1.5L Turbo Petrol / Hybrid</li>
+                <li>Transmission: Automatic & Manual Options</li>
+                <li>Fuel Efficiency: Up to 22 km/l</li>
+                <li>Advanced Safety Features & Infotainment System</li>
+            </ul>
+
+            <h2>Price & Availability</h2>
+            <p>The new Maruti car is expected to be launched in major cities across India by mid-2026. Price starts from ₹8,50,000/- onwards.</p>
+
+            <a class="buy-link" href="YOUR_MONETAG_OR_AFFILIATE_LINK_HERE" target="_blank">Check Price & Buy Now</a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Maruti Suzuki Launch Info. All Rights Reserved.
+    </footer>
+</body>
+</html>
